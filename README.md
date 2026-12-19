@@ -12,6 +12,10 @@ You switch targets to heal the tank. Then the bard needs a raise. How long has y
 
 DoTKeeper keeps track of your damage-over-time effects while you heal. Switch between enemies to see the countdown for each one.
 
+Spend less time watching your debuff bar. Gentle audio cues help you avoid both missed refreshes and refreshing too early, so you can keep your attention on the fight.
+
+**DoTKeeper is an audiovisual timer.** It provides visual countdowns and audio reminders only. It never presses buttons or uses skills for you. You control every action.
+
 **Jobs** · Astrologian · Sage · Scholar · White Mage
 
 ### Choose your countdown
