@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "Author": "TwelveMoths",
+    "Name": "DoTKeeper",
+    "InternalName": "DoTKeeper",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Track your healer DoTs while switching targets to heal. Choose a countdown HUD and up to three audio reminders. Supports Astrologian, Sage, Scholar, and White Mage.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/twelvemoths/DalamudPlugins",
+    "Tags": [
+      "dot",
+      "healer",
+      "tracker",
+      "sage",
+      "astrologian",
+      "scholar",
+      "white mage",
+      "reminder",
+      "ffxiv",
+      "dalamud",
+      "xiv",
+      "raid"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A gentle reminder to maintain your regularly scheduled violence.",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/twelvemoths/DalamudPlugins/main/images/DoTKeeper.png",
+    "DownloadLinkInstall": "https://github.com/twelvemoths/DalamudPlugins/releases/download/DoTKeeper-v0.1.0.0/DoTKeeper-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvemoths/DalamudPlugins/releases/download/DoTKeeper-v0.1.0.0/DoTKeeper-0.1.0.0.zip",
+    "LastUpdate": 1797705960
+  }
+]
