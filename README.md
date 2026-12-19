@@ -2,7 +2,25 @@
 
 ## Dalamud plugins for Final Fantasy XIV
 
-DoTKeeper is in private testing. Installation instructions will appear here when it’s ready.
+## Installation
+
+Add the TwelveMoths repository to Dalamud using the URL below.
+
+```text
+https://raw.githubusercontent.com/twelvemoths/DalamudPlugins/main/repo.json
+```
+
+1. Type `/xlsettings` in game and open the **Experimental** tab.
+2. Find **Custom Plugin Repositories**.
+3. Paste the repository URL into the empty field and click **+**.
+4. Click **Save and Close**.
+5. Type `/xlplugins` and search for **DoTKeeper**.
+6. Click **Install**.
+7. Type `/dotkeeper` to customize your HUD and audio reminders.
+
+You only need to add the TwelveMoths repository once.
+
+*This independent third-party repository is maintained by TwelveMoths. Only add repositories you trust.*
 
 ## <img src="images/DoTKeeper.png" width="36" align="absmiddle" alt=""> DoTKeeper
 
