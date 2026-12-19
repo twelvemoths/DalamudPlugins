@@ -14,10 +14,24 @@ DoTKeeper keeps track of your damage-over-time effects while you heal. Switch be
 
 **Jobs** · Astrologian · Sage · Scholar · White Mage
 
-<p align="center"><img src="images/comet.webp" width="21%" align="middle" alt="Comet HUD with 26 seconds remaining"> <img src="images/tracking.webp" width="76%" align="middle" alt="Sage tracking Eukrasian Dyskrasia in settings with 9.1 seconds left"></p>
+### Choose your countdown
+
+Comet draws a gold trail around your spell icon. Minimal keeps just the icon and the seconds left.
+
+<table align="center"><thead><tr><th width="50%">Comet</th><th width="50%">Minimal</th></tr></thead><tbody><tr><td align="center" valign="middle"><img src="images/comet.webp" width="186" alt="Comet with 15 seconds left and a gold star halfway around the icon"></td><td align="center" valign="middle"><img src="images/minimal.webp" width="181" alt="Minimal with 26 seconds left"></td></tr></tbody></table>
 
 ### Make it yours
 
-Type `/dotkeeper` to choose a Comet or Minimal countdown, then adjust its size and position. Prefer to play by ear? Hide the HUD and set up to three reminders. Pick a time and one of six sounds for each.
+Type `/dotkeeper` to open settings.
 
-<img src="images/display.webp" width="100%" alt="DoTKeeper Display settings showing Comet style, HUD scale, live preview and position controls">
+**General** · Choose your healers, reduce motion, or check which spell DoTKeeper is tracking.
+
+<img src="images/tracking.webp" width="100%" alt="General settings showing a level 100 Sage with 28.1 seconds left on Eukrasian Dosis III">
+
+**Audio** · Set up to three reminders, each with its own timing, sound, and volume. Choose from six sounds. If you prefer to play by ear, turn off the HUD in General.
+
+<img src="images/audio.webp" width="100%" alt="Audio settings with Celestial Chime, Starlight, and Rosewood reminders">
+
+**Display** · Preview the countdown, adjust its size and position, and pick a theme. Even the stars can be dimmed.
+
+<img src="images/display.webp" width="100%" alt="Display controls and previews of Midnight, Moonstone, and Eclipse">
